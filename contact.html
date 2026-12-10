@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | Apni Mandi</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Styles only for the contact page.
+         You can move this block into style.css if you prefer. -->
+    <style>
+        .contact-intro {
+            max-width: 760px;
+            margin: 0 auto 40px;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        /* ---------- Info cards (same look as the price cards) ---------- */
+        .info-card {
+            background: white;
+            border: 2px solid #bbb;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .info-card:hover {
+            transform: scale(1.04);
+            border-color: #f5b82e;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+        }
+        .info-icon {
+            background: #1f6f4a;
+            color: white;
+            font-size: 40px;
+            padding: 16px 0;
+            transition: background-color 0.3s ease;
+        }
+        .info-card:hover .info-icon {
+            background: #f5b82e;
+        }
+        .info-body {
+            padding: 14px 18px 18px;
+        }
+        .info-body h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+            color: #1f6f4a;
+        }
+        .info-body p {
+            margin: 4px 0;
+            font-size: 14px;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        /* ---------- Form ---------- */
+        .form-wrap {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border: 2px solid #bbb;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: left;
+        }
+        .form-head {
+            background: #1f6f4a;
+            color: white;
+            padding: 14px 22px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        form {
+            padding: 22px;
+        }
+        .field {
+            margin-bottom: 18px;
+        }
+        .field label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #1f6f4a;
+            font-size: 14px;
+        }
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 11px 12px;
+            border: 2px solid #bbb;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: inherit;
+            background: #fffdf6;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .field textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            outline: none;
+            border-color: #f5b82e;
+            box-shadow: 0 0 0 3px rgba(245, 184, 46, 0.3);
+        }
+        .row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+        .submit-btn {
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-family: inherit;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .submit-btn:hover {
+            background: #1f6f4a;
+            color: white;
+            transform: scale(1.04);
+        }
+        .success-msg {
+            display: none;
+            margin-top: 18px;
+            padding: 14px;
+            background: #e8f3ec;
+            border: 2px solid #1f6f4a;
+            border-radius: 8px;
+            color: #14472f;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* ---------- FAQ ---------- */
+        .faq {
+            max-width: 760px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .faq details {
+            background: white;
+            border: 2px solid #bbb;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            padding: 14px 18px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: border-color 0.3s ease;
+        }
+        .faq details:hover,
+        .faq details[open] {
+            border-color: #f5b82e;
+        }
+        .faq summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #1f6f4a;
+        }
+        .faq p {
+            margin: 10px 0 0;
+            line-height: 1.6;
+            color: #444;
+            font-size: 14px;
+        }
+
+        .cta-block {
+            text-align: center;
+            margin: 40px 0 10px;
+        }
+    </style>
+</head>
+<body bgcolor="#fff8e7">
+ <header>
+  <nav>
+    <a href="homepage.html" class="logo">Apni<span>Mandi</span></a>
+    <br>
+    <ul>
+     <li><a href="homepage.html">Home</a></li>
+    <li><a href="products.html">Shop</a></li>
+    <li><a href="vendors.html">Vendors</a></li>
+    <li><a href="Aboutus.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<section class="hero small">
+  <h1>Contact Us</h1>
+  <p>Questions, feedback or want to sell with us? We would love to hear from you.</p>
+</section>
+
+<div class="deal-ticker">
+    <div class="ticker-track">
+        <span>🎉 Today's Deal: Free delivery on orders above Rs. 299! ⚡ Use code LOCAL10 for 10% off your first order!</span>
+        <span>🎉 Today's Deal: Free delivery on orders above Rs. 299!  ⚡ Use code LOCAL10 for 10% off your first order!</span>
+    </div>
+</div>
+
+<section class="section">
+
+  <h2>Get in Touch</h2>
+  <div class="contact-intro">
+    <p>
+      Whether you are a customer with a question about an order or a local seller
+      who wants to join Apni Mandi, reach out in any way that suits you and our
+      team will get back to you as soon as possible.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="info-card">
+      <div class="info-icon">📍</div>
+      <div class="info-body">
+        <h3>Visit Us</h3>
+        <p>12 Market Road</p>
+        <p>Delhi, India</p>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="info-icon">📞</div>
+      <div class="info-body">
+        <h3>Call Us</h3>
+        <p>+91 ***** *****</p>
+        <p>Mon - Sat, 9 AM to 7 PM</p>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="info-icon">✉️</div>
+      <div class="info-body">
+        <h3>Email Us</h3>
+        <p>hello@apnimandi.in</p>
+        <p>We reply within 24 hours</p>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="info-icon">🕒</div>
+      <div class="info-body">
+        <h3>Working Hours</h3>
+        <p>Mon - Sat: 9 AM - 7 PM</p>
+        <p>Sunday: Closed</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Send Us a Message</h2>
+  <div class="form-wrap">
+    <div class="form-head">📝 Contact Form</div>
+    <form id="contactForm">
+      <div class="row">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}">
+        </div>
+        <div class="field">
+          <label for="subject">I am contacting about</label>
+          <select id="subject" name="subject" required>
+            <option value="">-- Select a topic --</option>
+            <option>Order or delivery</option>
+            <option>I want to sell on Apni Mandi</option>
+            <option>Product or price query</option>
+            <option>Feedback or suggestion</option>
+            <option>Something else</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <div style="text-align:center;">
+        <button type="submit" class="btn submit-btn">Send Message</button>
+      </div>
+
+      <div class="success-msg" id="successMsg">
+        ✅ Thank you! Your message has been received. We will get back to you soon.
+      </div>
+    </form>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq">
+    <details>
+      <summary>How do I become a seller on Apni Mandi?</summary>
+      <p>Choose "I want to sell on Apni Mandi" in the form above, or email us. We will help you set up your shop and list your products.</p>
+    </details>
+    <details>
+      <summary>Is delivery free?</summary>
+      <p>Yes, delivery is free on orders above Rs. 299. Smaller orders have a small delivery charge.</p>
+    </details>
+    <details>
+      <summary>How do I use the LOCAL10 code?</summary>
+      <p>Enter the code LOCAL10 at checkout on your first order to get 10% off.</p>
+    </details>
+    <details>
+      <summary>How long does delivery take?</summary>
+      <p>Since sellers are from your own neighbourhood, most orders reach you the same day or the next day.</p>
+    </details>
+  </div>
+
+  <div class="cta-block">
+    <h2>Ready to explore?</h2>
+    <p>Browse fresh and handmade products from sellers near you.</p>
+    <br>
+    <a href="products.html" class="btn">Start Shopping</a>
+  </div>
+
+</section>
+
+<footer>
+  <h3>Apni Mandi</h3>
+  <p>Your neighbourhood marketplace</p>
+  <p>12 Market Road, Delhi</p>
+  <p>Phone: +91 ***** *****</p>
+  <p>Email: hello@apnimandi.in</p>
+  <p>&copy; 2026 Apni Mandi. All rights reserved.</p>
+</footer>
+
+
+  // Front-end only: shows a thank-you message instead of sending data anywhere.
+  document.getElementById("contactForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    document.getElementById("successMsg").style.display = "block";
+    this.reset();
+  });
+<script src="script.js"></script>
+</body>
+</html>

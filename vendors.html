@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vendors | Apni Mandi</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Styles only for the vendors page.
+         You can move this block into style.css if you prefer. -->
+    <style>
+        .vendor-intro {
+            max-width: 760px;
+            margin: 0 auto 30px;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        /* ---------- Filter buttons ---------- */
+        .filters {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+        .filter-btn {
+            border: 2px solid #1f6f4a;
+            background: white;
+            color: #1f6f4a;
+            padding: 8px 18px;
+            margin: 4px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: bold;
+            font-family: inherit;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+        }
+        .filter-btn:hover {
+            border-color: #f5b82e;
+            color: #2b2b2b;
+            background: #f5b82e;
+        }
+        .filter-btn.active {
+            background: #1f6f4a;
+            color: white;
+            border-color: #1f6f4a;
+        }
+
+        /* ---------- Vendor cards (same look as price / product cards) ---------- */
+        .vendor-card {
+            background: white;
+            border: 2px solid #bbb;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .vendor-card:hover {
+            transform: scale(1.04);
+            border-color: #f5b82e;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+        }
+        .vendor-img {
+            background: #1f6f4a;
+            color: white;
+            font-size: 56px;
+            padding: 22px 0;
+            transition: background-color 0.3s ease;
+        }
+        .vendor-card:hover .vendor-img {
+            background: #f5b82e;
+        }
+        .vendor-info {
+            padding: 14px 18px 18px;
+        }
+        .vendor-info h3 {
+            margin: 0 0 6px;
+            font-size: 18px;
+            color: #1f6f4a;
+            transition: color 0.3s ease;
+        }
+        .vendor-card:hover .vendor-info h3 {
+            color: #2b2b2b;
+        }
+        .vendor-tag {
+            display: inline-block;
+            background: #e8f3ec;
+            color: #14472f;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 3px 12px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+        }
+        .vendor-info p {
+            margin: 6px 0;
+            font-size: 14px;
+            color: #444;
+            line-height: 1.5;
+        }
+        .vendor-info .sells {
+            color: #c25e00;
+            font-weight: bold;
+        }
+        .vendor-info .area {
+            color: #666;
+            padding-top: 8px;
+            border-top: 1px dashed #d8d8d8;
+        }
+
+        .cta-block {
+            text-align: center;
+            margin: 50px 0 10px;
+        }
+    </style>
+</head>
+<body bgcolor="">
+<header>
+  <nav>
+    <a href="homepage.html" class="logo">Apni<span>Mandi</span></a>
+    <br>
+    <ul>
+     <li><a href="homepage.html">Home</a></li>
+    <li><a href="products.html">Shop</a></li>
+    <li><a href="vendors.html">Vendors</a></li>
+    <li><a href="Aboutus.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<section class="hero small">
+  <h1>Our Local Vendors</h1>
+  <p>Meet the farmers, artisans and shopkeepers who bring fresh and handmade products to your door.</p>
+</section>
+
+<div class="deal-ticker">
+    <div class="ticker-track">
+        <span>🎉 Today's Deal: Free delivery on orders above Rs. 299! ⚡ Use code LOCAL10 for 10% off your first order!</span>
+        <span>🎉 Today's Deal: Free delivery on orders above Rs. 299!  ⚡ Use code LOCAL10 for 10% off your first order!</span>
+    </div>
+</div>
+
+<section class="section">
+
+  <h2>Meet the Sellers</h2>
+  <div class="vendor-intro">
+    <p>
+      Every vendor on Apni Mandi is from a neighbourhood near you. Buying from them
+      means fresher products, fair prices and support for your own community.
+    </p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="Vegetables">🥦 Vegetables</button>
+    <button class="filter-btn" data-filter="Fruits">🍎 Fruits</button>
+    <button class="filter-btn" data-filter="Dairy">🥛 Dairy</button>
+    <button class="filter-btn" data-filter="Spices">🌶️ Spices</button>
+    <button class="filter-btn" data-filter="Handicrafts">🏺 Handicrafts</button>
+    <button class="filter-btn" data-filter="Clothing">👕 Clothing</button>
+    <button class="filter-btn" data-filter="Sweets">🍬 Sweets</button>
+  </div>
+
+  <div class="grid" id="vendorGrid">
+
+    <div class="vendor-card" data-category="Vegetables">
+      <div class="vendor-img">🍅</div>
+      <div class="vendor-info">
+        <h3>Sharma Fresh Farm</h3>
+        <span class="vendor-tag">Vegetables</span>
+        <p>Farm-fresh vegetables picked every morning.</p>
+        <p class="sells">Tomatoes, Spinach, Potatoes, Onions</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+    <div class="vendor-card" data-category="Fruits">
+      <div class="vendor-img">🍎</div>
+      <div class="vendor-info">
+        <h3>Himalayan Orchards</h3>
+        <span class="vendor-tag">Fruits</span>
+        <p>Crisp seasonal fruits straight from the orchard.</p>
+        <p class="sells">Apples, Bananas, Mangoes, Pomegranate</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+    <div class="vendor-card" data-category="Dairy">
+      <div class="vendor-img">🥛</div>
+      <div class="vendor-info">
+        <h3>Gokul Dairy</h3>
+        <span class="vendor-tag">Dairy</span>
+        <p>Pure and fresh dairy products made every day.</p>
+        <p class="sells">Milk, Curd, Paneer, Desi Ghee</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+    <div class="vendor-card" data-category="Spices">
+      <div class="vendor-img">🌶️</div>
+      <div class="vendor-info">
+        <h3>Masala Ghar</h3>
+        <span class="vendor-tag">Spices</span>
+        <p>Freshly ground masalas full of aroma and flavour.</p>
+        <p class="sells">Turmeric, Red Chilli, Cumin, Garam Masala</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+    <div class="vendor-card" data-category="Handicrafts">
+      <div class="vendor-img">🏺</div>
+      <div class="vendor-info">
+        <h3>Kumhar Crafts</h3>
+        <span class="vendor-tag">Handicrafts</span>
+        <p>Handmade pottery and decor by local artisans.</p>
+        <p class="sells">Clay Pot, Bamboo Basket, Jute Bag</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+    <div class="vendor-card" data-category="Clothing">
+      <div class="vendor-img">👕</div>
+      <div class="vendor-info">
+        <h3>Rangrez Tailors</h3>
+        <span class="vendor-tag">Clothing</span>
+        <p>Comfortable cotton clothing stitched by neighbourhood tailors.</p>
+        <p class="sells">Cotton Kurta, Dupatta, Kids T-shirt</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+    <div class="vendor-card" data-category="Sweets">
+      <div class="vendor-img">🍬</div>
+      <div class="vendor-info">
+        <h3>Gupta Sweets</h3>
+        <span class="vendor-tag">Sweets</span>
+        <p>Traditional sweets made in small batches.</p>
+        <p class="sells">Motichoor Ladoo, Kaju Katli, Gulab Jamun</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+    <div class="vendor-card" data-category="Sweets">
+      <div class="vendor-img">🍯</div>
+      <div class="vendor-info">
+        <h3>Madhu Bee Farm</h3>
+        <span class="vendor-tag">Sweets</span>
+        <p>Pure, natural honey collected from local hives.</p>
+        <p class="sells">Honey</p>
+        <p class="area">📍 Delhi</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cta-block">
+    <h2>Want to sell on Apni Mandi?</h2>
+    <p>Join our local vendors. Get in touch and we will help you set up your shop.</p>
+    <br>
+    <a href="contact.html" class="btn">Become a Vendor</a>
+    <a href="products.html" class="btn">Start Shopping</a>
+  </div>
+
+</section>
+
+<footer>
+  <h3>Apni Mandi</h3>
+  <p>Your neighbourhood marketplace</p>
+  <p>12 Market Road, Delhi</p>
+  <p>Phone: +91 ***** *****</p>
+  <p>Email: hello@apnimandi.in</p>
+  <p>&copy; 2026 Apni Mandi. All rights reserved.</p>
+</footer>
+
+  // Filter vendors by category
+  var buttons = document.querySelectorAll(".filter-btn");
+  var cards = document.querySelectorAll(".vendor-card");
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      buttons.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+
+      var filter = btn.getAttribute("data-filter");
+      cards.forEach(function (card) {
+        var show = filter === "all" || card.getAttribute("data-category") === filter;
+        card.style.display = show ? "block" : "none";
+      });
+    });
+  });
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Cart | Apni Mandi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="#fff8e7">
+<header>
+  <nav>
+    <a href="homepage.html" class="logo">Apni<span>Mandi</span></a>
+    <ul>
+      <li><a href="homepage.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="vendors.html">Vendors</a></li>
+      <li><a href="Aboutus.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="section">
+  <h2>Your Cart</h2>
+
+  <div id="cartEmpty" class="card" style="display:none;">
+    <p>Your cart is empty.</p>
+    <a href="products.html" class="btn">Start Shopping</a>
+  </div>
+
+  <div id="cartWrap" class="cart-wrap" style="display:none;">
+    <div>
+      <div id="cartItems"></div>
+      <button type="button" id="clearCart" class="remove-btn">Clear cart</button>
+    </div>
+    <aside class="summary">
+      <h3>Order Summary</h3>
+      <p>Items: <span id="sumItems">0</span></p>
+      <p>Subtotal: <span id="sumSubtotal"></span></p>
+      <p id="sumDiscountRow" style="display:none;">Discount: <span id="sumDiscount"></span></p>
+      <p>Delivery: <span id="sumDelivery"></span></p>
+      <p id="deliveryHint" style="display:none;"></p>
+      <h3>Total: <span id="sumTotal"></span></h3>
+      <input type="text" id="couponInput" placeholder="Coupon code">
+      <button type="button" id="couponBtn" class="btn">Apply</button>
+      <p id="couponMsg" class="coupon-msg"></p>
+    </aside>
+  </div>
+
+  <div id="checkoutSection" style="display:none;">
+    <h2>Checkout</h2>
+    <form id="checkoutForm" class="checkout-form">
+      <input type="text" name="name" placeholder="Full name" required>
+      <input type="tel" name="phone" placeholder="10-digit phone" pattern="[0-9]{10}" required>
+      <textarea name="address" placeholder="Delivery address" required></textarea>
+      <select name="payment">
+        <option>Cash on Delivery</option>
+        <option>UPI</option>
+      </select>
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </div>
+
+  <div id="orderDone" class="card" style="display:none;"></div>
+  <div id="pastOrders" style="display:none;"></div>
+</section>
+
+<footer>
+  <h3>Apni Mandi</h3>
+  <p>&copy; 2026 Apni Mandi. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

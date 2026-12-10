@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shop | Apni Mandi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="#fff8e7">
+ <header>
+ <header>
+  <nav>
+    <a href="homepage.html" class="logo">Apni<span>Mandi</span></a>
+    <br>
+    <ul>
+     <li><a href="homepage.html">Home</a></li>
+    <li><a href="products.html">Shop</a></li>
+    <li><a href="vendors.html">Vendors</a></li>
+    <li><a href="Aboutus.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<section class="hero small">
+  <h1>Shop Local Products</h1>
+  <p>Fresh and handmade items from sellers near you.</p>
+</section>
+
+<div class="deal-ticker">
+    <div class="ticker-track">
+        <span>🎉 Today's Deal: Free delivery on orders above Rs. 299! ⚡ Use code LOCAL10 for 10% off your first order!</span>
+        <span>🎉 Today's Deal: Free delivery on orders above Rs. 299!  ⚡ Use code LOCAL10 for 10% off your first order!</span>
+    </div>
+</div>
+
+<section class="section">
+  <h2>Shop by Category</h2>
+  
+  <input type="text" id="productSearch" placeholder="Search products or sellers..." class="search-box">
+<p id="searchMsg" style="display:none;">No products found.</p>
+  <div class="grid">
+    <a href="#veg" class="card"><span class="cat-icon">🥦</span>Vegetables
+      <p>4 popular items</p>
+    </a>
+    <a href="#fruit" class="card"><span class="cat-icon">🍎</span>Fruits
+      <p>4 popular items</p>
+    </a>
+    <a href="#dairy" class="card"><span class="cat-icon">🥛</span>Dairy
+      <p>4 popular items</p>
+    </a>
+    <a href="#spice" class="card"><span class="cat-icon">🌶️</span>Spices
+      <p>4 popular items</p>
+    </a>
+    <a href="#craft" class="card"><span class="cat-icon">🏺</span>Handicrafts
+      <p>4 popular items</p>
+    </a>
+    <a href="#cloth" class="card"><span class="cat-icon">👕</span>Clothing
+      <p>4 popular items</p>
+    </a>
+    <a href="#sweet" class="card"><span class="cat-icon">🍬</span>Sweets
+      <p>4 popular items</p>
+    </a>
+    <a href="#bake" class="card"><span class="cat-icon">🍞</span>Bakery
+      <p>4 popular items</p>
+    </a>
+  </div>
+  <h2>Featured Products</h2>
+  <div class="grid">
+    <div class="product-card">
+      <div class="product-img">🍅</div>
+      <div class="product-info">
+        <h3>Tomatoes</h3>
+        <p class="price">Rs. 40 per kg</p>
+        <p class="seller">Sold by Sharma Fresh Farm</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🍎</div>
+      <div class="product-info">
+        <h3>Apples</h3>
+        <p class="price">Rs. 160 per kg</p>
+        <p class="seller">Sold by Himalayan Orchards</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🥛</div>
+      <div class="product-info">
+        <h3>Paneer</h3>
+        <p class="price">Rs. 320 per kg</p>
+        <p class="seller">Sold by Gokul Dairy</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🌶️</div>
+      <div class="product-info">
+        <h3>Red Chilli Powder</h3>
+        <p class="price">Rs. 110 per 250 g</p>
+        <p class="seller">Sold by Masala Ghar</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🏺</div>
+      <div class="product-info">
+        <h3>Clay Pot</h3>
+        <p class="price">Rs. 250</p>
+        <p class="seller">Sold by Kumhar Crafts</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">👕</div>
+      <div class="product-info">
+        <h3>Cotton Kurta</h3>
+        <p class="price">Rs. 599</p>
+        <p class="seller">Sold by Rangrez Tailors</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🍬</div>
+      <div class="product-info">
+        <h3>Motichoor Ladoo</h3>
+        <p class="price">Rs. 450 per kg</p>
+        <p class="seller">Sold by Gupta Sweets</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🍯</div>
+      <div class="product-info">
+        <h3>Honey</h3>
+        <p class="price">Rs. 320</p>
+        <p class="seller">Sold by Madhu Bee Farm</p>
+      </div>
+    </div>
+  </div>
+  <h2>Price List by Category</h2>
+  <div class="grid">
+    <div class="price-card" id="veg">
+      <h3>🥦 Vegetables</h3>
+      <ul class="price-list">
+        <li><span class="item">Tomatoes</span><span class="rate">Rs. 40 / kg</span></li>
+        <li><span class="item">Spinach</span><span class="rate">Rs. 30 / bunch</span></li>
+        <li><span class="item">Potatoes</span><span class="rate">Rs. 25 / kg</span></li>
+        <li><span class="item">Onions</span><span class="rate">Rs. 35 / kg</span></li>
+      </ul>
+    </div>
+    <div class="price-card" id="fruit">
+      <h3>🍎 Fruits</h3>
+      <ul class="price-list">
+        <li><span class="item">Bananas</span><span class="rate">Rs. 50 / dozen</span></li>
+        <li><span class="item">Apples</span><span class="rate">Rs. 160 / kg</span></li>
+        <li><span class="item">Mangoes</span><span class="rate">Rs. 120 / kg</span></li>
+        <li><span class="item">Pomegranate</span><span class="rate">Rs. 180 / kg</span></li>
+      </ul>
+    </div>
+    <div class="price-card" id="dairy">
+      <h3>🥛 Dairy</h3>
+      <ul class="price-list">
+        <li><span class="item">Fresh Milk</span><span class="rate">Rs. 60 / litre</span></li>
+        <li><span class="item">Curd</span><span class="rate">Rs. 50 / 500 g</span></li>
+        <li><span class="item">Paneer</span><span class="rate">Rs. 320 / kg</span></li>
+        <li><span class="item">Desi Ghee</span><span class="rate">Rs. 650 / 500 g</span></li>
+      </ul>
+    </div>
+    <div class="price-card" id="spice">
+      <h3>🌶️ Spices</h3>
+      <ul class="price-list">
+        <li><span class="item">Turmeric Powder</span><span class="rate">Rs. 90 / 250 g</span></li>
+        <li><span class="item">Red Chilli Powder</span><span class="rate">Rs. 110 / 250 g</span></li>
+        <li><span class="item">Cumin Seeds</span><span class="rate">Rs. 80 / 200 g</span></li>
+        <li><span class="item">Garam Masala</span><span class="rate">Rs. 140 / 200 g</span></li>
+      </ul>
+    </div>
+    <div class="price-card" id="craft">
+      <h3>🏺 Handicrafts</h3>
+      <ul class="price-list">
+        <li><span class="item">Clay Pot</span><span class="rate">Rs. 250</span></li>
+        <li><span class="item">Bamboo Basket</span><span class="rate">Rs. 220</span></li>
+        <li><span class="item">Wooden Spoon Set</span><span class="rate">Rs. 180</span></li>
+        <li><span class="item">Jute Bag</span><span class="rate">Rs. 150</span></li>
+      </ul>
+    </div>
+    <div class="price-card" id="cloth">
+      <h3>👕 Clothing</h3>
+      <ul class="price-list">
+        <li><span class="item">Cotton Kurta</span><span class="rate">Rs. 599</span></li>
+        <li><span class="item">Handloom Dupatta</span><span class="rate">Rs. 350</span></li>
+        <li><span class="item">Kids T-shirt</span><span class="rate">Rs. 249</span></li>
+        <li><span class="item">Cotton Towel</span><span class="rate">Rs. 199</span></li>
+      </ul>
+    </div>
+    <div class="price-card" id="sweet">
+      <h3>🍬 Sweets</h3>
+      <ul class="price-list">
+        <li><span class="item">Motichoor Ladoo</span><span class="rate">Rs. 450 / kg</span></li>
+        <li><span class="item">Kaju Katli</span><span class="rate">Rs. 900 / kg</span></li>
+        <li><span class="item">Gulab Jamun</span><span class="rate">Rs. 320 / kg</span></li>
+        <li><span class="item">Honey</span><span class="rate">Rs. 320</span></li>
+      </ul>
+    </div>
+    <div class="price-card" id="bake">
+      <h3>🍞 Bakery</h3>
+      <ul class="price-list">
+        <li><span class="item">Wheat Bread</span><span class="rate">Rs. 45</span></li>
+        <li><span class="item">Cookies</span><span class="rate">Rs. 120 / packet</span></li>
+        <li><span class="item">Cake Rusk</span><span class="rate">Rs. 80</span></li>
+        <li><span class="item">Homemade Cake</span><span class="rate">Rs. 450 / kg</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h3>Apni Mandi</h3>
+  <p>Your neighbourhood marketplace</p>
+  <p>12 Market Road, Delhi</p>
+  <p>Phone: +91 ***** *****</p>
+  <p>Email: hello@apnimandi.in</p>
+  <p>&copy; 2026 Apni Mandi. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
